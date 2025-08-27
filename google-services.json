@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1076252815954",
+    "project_id": "rnfb-expo-playground",
+    "storage_bucket": "rnfb-expo-playground.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1076252815954:android:097db98e0d7f14e4efa58b",
+        "android_client_info": {
+          "package_name": "com.michaelverdon.rnfbexpoplayground"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACiMzN1-19fp6i8djox8I_SQuHKb_vS3Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
